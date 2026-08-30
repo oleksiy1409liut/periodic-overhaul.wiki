@@ -1,0 +1,1 @@
+so like, welcome to the wiki of Periodic Overhaul (PO), this mod is supposed to vanilla override a lot of things to allow having every periodic table element, this mod is highly unfinished but we already have enough content for 1-3 hours of playtime unless youre speedrunning, its inspired by the periodic madness factorio mod and factorio itself, hence the multicrafter stuff
