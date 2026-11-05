@@ -25,7 +25,7 @@ this page will tell what elements will be on what stages of mods progression (an
 - silver (Ag) (WIP)
 - manganese (Mn) (IG)
 - barium (Ba) (WIP)
-
+in electric age you get access to oil
 ELECTRIC AGE (actual early game):
 - He (NRN)
 - Be (NRN)
